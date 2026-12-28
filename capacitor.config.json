@@ -1,0 +1,8 @@
+{
+  "appId": "com.shaolin.wushusadhana",
+  "appName": "Shaolin Wushu Sadhana",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
