@@ -1,0 +1,17 @@
+{
+  "name": "shaolin-wushu-sadhana",
+  "version": "1.0.0",
+  "description": "Shaolin & Wushu Workout and Belt Exam App (Web + Android)",
+  "scripts": {
+    "add-android": "npx cap add android",
+    "sync": "npx cap sync android",
+    "open-android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  }
+}

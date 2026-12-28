@@ -1,0 +1,10 @@
+{
+  "name": "শাওলিন ও উশু সাধনা",
+  "short_name": "উশু সাধনা",
+  "description": "মঙ্ক-নির্ভর কুংফু প্রশিক্ষণ, AI পজ-ডিটেকশন ও বেল্ট পরীক্ষা অ্যাপ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0F0F0E",
+  "theme_color": "#0F0F0E",
+  "orientation": "portrait"
+}
